@@ -16,4 +16,3 @@ jobs:
           leetcode-csrf-token: ${{ secrets.csrftoken }}
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
           destination-folder: solutions
-          verbose: true
